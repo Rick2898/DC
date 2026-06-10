@@ -1,0 +1,1 @@
+Here you can find some excecises in power bi and can check like portfolio
